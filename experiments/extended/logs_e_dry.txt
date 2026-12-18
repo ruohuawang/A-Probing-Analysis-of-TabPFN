@@ -1,0 +1,25 @@
+orders {'fixed': {'order': [0, 1, 2, 3, 4, 5], 'method': None, 'has_fp': True}, 'shuffle': {'order': [5, 0, 3, 2, 4, 1], 'method': 'shuffle', 'has_fp': True}}
+selected perms [([0, 1, 2, 3, 4], 'D', 'D'), ([3, 1, 4, 0, 2], 'D', 'D'), ([0, 2, 1, 3, 4], 'B', 'B'), ([0, 1, 3, 2, 4], 'A', 'D'), ([0, 1, 3, 4, 2], 'D', 'A'), ([0, 3, 4, 1, 2], 'D', 'B'), ([0, 3, 4, 2, 1], 'B', 'D'), ([2, 3, 4, 0, 1], 'A', 'A'), ([0, 2, 3, 1, 4], 'D', 'D'), ([0, 2, 3, 4, 1], 'D', 'D'), ([0, 3, 1, 2, 4], 'B', 'B'), ([2, 0, 3, 1, 4], 'B', 'D'), ([2, 3, 0, 4, 1], 'D', 'B'), ([3, 0, 1, 2, 4], 'D', 'A'), ([3, 0, 2, 1, 4], 'D', 'B'), ([3, 0, 2, 4, 1], 'B', 'D'), ([3, 2, 0, 1, 4], 'A', 'A'), ([3, 2, 4, 0, 1], 'D', 'D'), ([3, 4, 0, 1, 2], 'A', 'D'), ([3, 4, 0, 2, 1], 'D', 'B'), ([0, 1, 2, 4, 3], 'D', 'D'), ([0, 1, 4, 2, 3], 'A', 'D'), ([0, 1, 4, 3, 2], 'D', 'A'), ([0, 2, 1, 4, 3], 'B', 'B')]
+full counts {'fixed': {'D': 68, 'A': 24, 'B': 28}, 'shuffle': {'D': 68, 'A': 16, 'B': 36}}
+selected counts {'fixed': {'D': 13, 'B': 6, 'A': 5}, 'shuffle': {'D': 12, 'B': 7, 'A': 5}}
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_e_permutation.json
+[E main] shift fixed done (19s)
+[E main] shift shuffle done (37s)
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_e_permutation.json
+main done 37.907918214797974
+[E fp 2x2] fp=True perm=identity done (1s)
+[E fp 2x2] fp=True perm=random done (2s)
+[E fp 2x2] fp=False perm=identity done (3s)
+[E fp 2x2] fp=False perm=random done (3s)
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_e_permutation.json
+fp2x2 done 41.2998263835907
+[E duplicate] fp=True done (1s)
+[E duplicate] fp=False done (1s)
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_e_permutation.json
+duplicate done 42.77539777755737
+[E roworder] seed 0 done (7s)
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_e_permutation.json
+roworder done 49.62876629829407
+[E batch] seed 0 done (0s)
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_e_permutation.json
+total 50.14202904701233 s

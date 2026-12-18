@@ -1,0 +1,45 @@
+{
+  "formula_id": "context_coeff",
+  "display_name": "Context-dependent coefficients: y = alpha_ctx*(a*b) + beta_ctx*c",
+  "formula_latex": "y = \\alpha_{\\mathrm{ctx}}\\,(a b) + \\beta_{\\mathrm{ctx}}\\,c",
+  "feature_names": ["a", "b", "c"],
+  "primary": "ab",
+  "targets": ["ab", "alpha_ab", "y", "c", "a", "b"],
+  "token_targets": ["ab", "y"],
+  "target_labels": {
+    "ab": "a·b",
+    "alpha_ab": "α_ctx·a·b",
+    "y": "y = α_ctx·ab + β_ctx·c",
+    "c": "input c",
+    "a": "input a",
+    "b": "input b",
+    "shuffled": "shuffled a·b (control)"
+  },
+  "stage_plot_groups": [["ab", "alpha_ab", "y", "shuffled"], ["c", "a", "b"]],
+  "n_context": 512,
+  "n_query": 2048,
+  "n_seeds": 20,
+  "probe_test_frac": 0.25,
+  "permutation_control": null,
+  "crossfit": {
+    "n_fits": 20,
+    "seed_start": 100,
+    "n_query": 2048,
+    "test_frac": 0.25,
+    "key_stages": ["FD1", "FD2", "FD3", "CA1", "CA2", "CA3", "L2", "L4", "L7", "LN"],
+    "targets": ["ab", "alpha_ab", "y"],
+    "n_folds": 4,
+    "group_seed": 4242
+  },
+  "taskvector": {
+    "n_reps": 3,
+    "model_seeds": [42, 43, 44],
+    "steer_seeds": [43, 44, 45],
+    "n_model_data": 2000,
+    "n_ctx": 1600,
+    "n_steer": 1024,
+    "split": [512, 256, 256],
+    "sites": ["L0", "L2", "L5", "LN"],
+    "alphas": [0.0, 0.1, 0.2, 0.5, 1.0, 1.5, 2.0, 3.0, 5.0, 10.0]
+  }
+}

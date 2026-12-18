@@ -1,0 +1,127 @@
+{
+  "config": {
+    "model": "C:\\writings\\PFN\\weights\\tabpfn-v3.5-fast-20260909.safetensors",
+    "model_exists": true,
+    "seed_base": 42,
+    "model_n_estimators": "auto (TabPFN-3.5-fast 默认 4)"
+  },
+  "variants": {
+    "paper_text": {
+      "formula_checks": {
+        "same_a": true,
+        "b_is_zero_in_add": true,
+        "same_c": true,
+        "y_add_equals_c": true,
+        "y_mult_formula_recomputed": true,
+        "shape_mult": [
+          1024,
+          3
+        ],
+        "shape_add": [
+          1024,
+          3
+        ]
+      },
+      "n_split": {
+        "train": 512,
+        "val": 256,
+        "test": 256
+      },
+      "empirical_moments": {
+        "mult": {
+          "mean_y": 0.046339114740845865,
+          "var_y": 2.0147805966035093,
+          "cov_y_c": 0.9925538503917928,
+          "theory_var_y": 2.0,
+          "theory_cov_y_c": 1.0
+        },
+        "add": {
+          "mean_y": 0.038321535384797045,
+          "var_y": 1.029275860744784,
+          "theory_var_y": 1.0
+        }
+      },
+      "smoke_test_tabpfn35_fast": {
+        "mult": {
+          "val": {
+            "mse": 0.0008786043113605012,
+            "r2": 0.9995743128046225
+          },
+          "test": {
+            "mse": 0.0021492256022451854,
+            "r2": 0.9988709753333258
+          }
+        },
+        "add": {
+          "val": {
+            "mse": 6.036647060102245e-06,
+            "r2": 0.9999935761750488
+          },
+          "test": {
+            "mse": 7.048984956260044e-06,
+            "r2": 0.9999934220665762
+          }
+        }
+      }
+    },
+    "official_code": {
+      "formula_checks": {
+        "same_a": true,
+        "b_is_zero_in_add": true,
+        "same_c": true,
+        "y_add_equals_c": true,
+        "y_mult_formula_recomputed": true,
+        "shape_mult": [
+          1024,
+          3
+        ],
+        "shape_add": [
+          1024,
+          3
+        ]
+      },
+      "n_split": {
+        "train": 512,
+        "val": 256,
+        "test": 256
+      },
+      "empirical_moments": {
+        "mult": {
+          "mean_y": 0.774046778678894,
+          "var_y": 1.3497264385223389,
+          "cov_y_c": 0.36700801349284434,
+          "theory_var_y": 1.3633802276324185,
+          "theory_cov_y_c": 0.3633802276324186,
+          "theory_corr_y_c": 0.5162643669069851
+        },
+        "add": {
+          "mean_y": 0.8114680051803589,
+          "var_y": 0.34612274169921875,
+          "theory_var_y": 0.3633802276324186
+        }
+      },
+      "smoke_test_tabpfn35_fast": {
+        "mult": {
+          "val": {
+            "mse": 0.0017919372781564965,
+            "r2": 0.9986977773928387
+          },
+          "test": {
+            "mse": 0.0009395955860584363,
+            "r2": 0.9992719820365313
+          }
+        },
+        "add": {
+          "val": {
+            "mse": 3.887743409247995e-06,
+            "r2": 0.9999879448789454
+          },
+          "test": {
+            "mse": 2.3079399712761046e-06,
+            "r2": 0.9999938448129759
+          }
+        }
+      }
+    }
+  }
+}

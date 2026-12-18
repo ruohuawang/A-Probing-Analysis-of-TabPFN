@@ -1,0 +1,4 @@
+[cascade] seed 0 done 60.2s (total 60s)
+[quad] seed 0 done 22.1s (total 22s)
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_b_cascade_residual.json
+total 82.34282088279724 s

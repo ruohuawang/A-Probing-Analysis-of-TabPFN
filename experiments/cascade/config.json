@@ -1,0 +1,46 @@
+{
+  "formula_id": "cascade",
+  "display_name": "Multi-step cascade: u = a*b, v = u + c, y = v*d",
+  "formula_latex": "u = ab,\\quad v = u + c,\\quad y = v d",
+  "feature_names": ["a", "b", "c", "d"],
+  "primary": "u",
+  "targets": ["u", "v", "y", "a", "b", "c", "d"],
+  "token_targets": ["u", "v", "y"],
+  "target_labels": {
+    "u": "u = a·b",
+    "v": "v = u + c",
+    "y": "y = v·d",
+    "a": "input a",
+    "b": "input b",
+    "c": "input c",
+    "d": "input d",
+    "shuffled": "shuffled u (control)"
+  },
+  "stage_plot_groups": [["u", "v", "y", "shuffled"], ["a", "c", "d"]],
+  "n_context": 512,
+  "n_query": 2048,
+  "n_seeds": 20,
+  "probe_test_frac": 0.25,
+  "permutation_control": null,
+  "crossfit": {
+    "n_fits": 20,
+    "seed_start": 100,
+    "n_query": 2048,
+    "test_frac": 0.25,
+    "key_stages": ["FD1", "FD2", "FD3", "CA1", "CA2", "CA3", "L2", "L4", "L7", "LN"],
+    "targets": ["u", "v", "y"],
+    "n_folds": 4,
+    "group_seed": 4242
+  },
+  "taskvector": {
+    "n_reps": 3,
+    "model_seeds": [42, 43, 44],
+    "steer_seeds": [43, 44, 45],
+    "n_model_data": 2000,
+    "n_ctx": 1600,
+    "n_steer": 1024,
+    "split": [512, 256, 256],
+    "sites": ["L0", "L2", "L5", "LN"],
+    "alphas": [0.0, 0.1, 0.2, 0.5, 1.0, 1.5, 2.0, 3.0, 5.0, 10.0]
+  }
+}

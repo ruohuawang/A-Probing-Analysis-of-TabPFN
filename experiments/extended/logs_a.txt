@@ -1,0 +1,144 @@
+order [3, 2, 0, 1] ['fp', 'c', 'a', 'b'] shuffle True
+  seed 0 main stage E0 done t=15.6s
+  seed 0 main stage FD1 done t=21.5s
+  seed 0 main stage FD2 done t=27.4s
+  seed 0 main stage CA2 done t=34.9s
+  seed 0 main stage L2 done t=41.6s
+  seed 0 main stage L7 done t=48.4s
+seed 0 done in 86.1s (total 86s)
+  seed 1 main stage E0 done t=14.6s
+  seed 1 main stage FD1 done t=20.6s
+  seed 1 main stage FD2 done t=26.6s
+  seed 1 main stage CA2 done t=34.3s
+  seed 1 main stage L2 done t=41.0s
+  seed 1 main stage L7 done t=47.5s
+seed 1 done in 86.4s (total 173s)
+  seed 2 main stage E0 done t=14.0s
+  seed 2 main stage FD1 done t=19.6s
+  seed 2 main stage FD2 done t=25.3s
+  seed 2 main stage CA2 done t=33.0s
+  seed 2 main stage L2 done t=39.6s
+  seed 2 main stage L7 done t=46.3s
+seed 2 done in 85.0s (total 258s)
+  seed 3 main stage E0 done t=14.5s
+  seed 3 main stage FD1 done t=20.8s
+  seed 3 main stage FD2 done t=26.7s
+  seed 3 main stage CA2 done t=34.4s
+  seed 3 main stage L2 done t=41.6s
+  seed 3 main stage L7 done t=48.3s
+seed 3 done in 68.1s (total 326s)
+  seed 4 main stage E0 done t=15.1s
+  seed 4 main stage FD1 done t=20.9s
+  seed 4 main stage FD2 done t=26.7s
+  seed 4 main stage CA2 done t=34.6s
+  seed 4 main stage L2 done t=41.3s
+  seed 4 main stage L7 done t=47.7s
+seed 4 done in 77.8s (total 403s)
+  seed 5 main stage E0 done t=49.6s
+  seed 5 main stage FD1 done t=59.8s
+  seed 5 main stage FD2 done t=68.3s
+  seed 5 main stage CA2 done t=77.5s
+  seed 5 main stage L2 done t=84.1s
+  seed 5 main stage L7 done t=90.7s
+seed 5 done in 110.4s (total 514s)
+  seed 6 main stage E0 done t=14.9s
+  seed 6 main stage FD1 done t=20.9s
+  seed 6 main stage FD2 done t=26.8s
+  seed 6 main stage CA2 done t=39.3s
+  seed 6 main stage L2 done t=46.0s
+  seed 6 main stage L7 done t=52.7s
+seed 6 done in 72.3s (total 586s)
+  seed 7 main stage E0 done t=14.5s
+  seed 7 main stage FD1 done t=20.5s
+  seed 7 main stage FD2 done t=26.4s
+  seed 7 main stage CA2 done t=34.0s
+  seed 7 main stage L2 done t=40.7s
+  seed 7 main stage L7 done t=47.4s
+seed 7 done in 67.5s (total 654s)
+  seed 8 main stage E0 done t=13.7s
+  seed 8 main stage FD1 done t=19.5s
+  seed 8 main stage FD2 done t=25.2s
+  seed 8 main stage CA2 done t=32.5s
+  seed 8 main stage L2 done t=39.4s
+  seed 8 main stage L7 done t=46.1s
+seed 8 done in 66.1s (total 720s)
+  seed 9 main stage E0 done t=14.2s
+  seed 9 main stage FD1 done t=20.2s
+  seed 9 main stage FD2 done t=26.2s
+  seed 9 main stage CA2 done t=33.9s
+  seed 9 main stage L2 done t=40.7s
+  seed 9 main stage L7 done t=47.5s
+seed 9 done in 66.4s (total 786s)
+  seed 10 main stage E0 done t=13.8s
+  seed 10 main stage FD1 done t=19.4s
+  seed 10 main stage FD2 done t=25.1s
+  seed 10 main stage CA2 done t=32.3s
+  seed 10 main stage L2 done t=38.7s
+  seed 10 main stage L7 done t=45.1s
+seed 10 done in 64.2s (total 850s)
+  seed 11 main stage E0 done t=13.7s
+  seed 11 main stage FD1 done t=19.4s
+  seed 11 main stage FD2 done t=25.0s
+  seed 11 main stage CA2 done t=32.5s
+  seed 11 main stage L2 done t=38.9s
+  seed 11 main stage L7 done t=45.3s
+seed 11 done in 63.9s (total 914s)
+  seed 12 main stage E0 done t=13.6s
+  seed 12 main stage FD1 done t=19.3s
+  seed 12 main stage FD2 done t=24.9s
+  seed 12 main stage CA2 done t=32.1s
+  seed 12 main stage L2 done t=38.5s
+  seed 12 main stage L7 done t=44.8s
+seed 12 done in 63.2s (total 977s)
+  seed 13 main stage E0 done t=14.1s
+  seed 13 main stage FD1 done t=19.7s
+  seed 13 main stage FD2 done t=25.3s
+  seed 13 main stage CA2 done t=32.4s
+  seed 13 main stage L2 done t=38.8s
+  seed 13 main stage L7 done t=45.4s
+seed 13 done in 64.0s (total 1041s)
+  seed 14 main stage E0 done t=13.6s
+  seed 14 main stage FD1 done t=19.2s
+  seed 14 main stage FD2 done t=24.9s
+  seed 14 main stage CA2 done t=32.1s
+  seed 14 main stage L2 done t=38.6s
+  seed 14 main stage L7 done t=45.0s
+seed 14 done in 63.9s (total 1105s)
+  seed 15 main stage E0 done t=13.6s
+  seed 15 main stage FD1 done t=19.4s
+  seed 15 main stage FD2 done t=25.1s
+  seed 15 main stage CA2 done t=32.5s
+  seed 15 main stage L2 done t=38.9s
+  seed 15 main stage L7 done t=45.3s
+seed 15 done in 64.0s (total 1169s)
+  seed 16 main stage E0 done t=13.5s
+  seed 16 main stage FD1 done t=19.2s
+  seed 16 main stage FD2 done t=24.9s
+  seed 16 main stage CA2 done t=32.0s
+  seed 16 main stage L2 done t=38.5s
+  seed 16 main stage L7 done t=44.9s
+seed 16 done in 63.8s (total 1233s)
+  seed 17 main stage E0 done t=13.5s
+  seed 17 main stage FD1 done t=19.2s
+  seed 17 main stage FD2 done t=26.9s
+  seed 17 main stage CA2 done t=34.1s
+  seed 17 main stage L2 done t=40.6s
+  seed 17 main stage L7 done t=47.1s
+seed 17 done in 65.8s (total 1299s)
+  seed 18 main stage E0 done t=13.7s
+  seed 18 main stage FD1 done t=19.3s
+  seed 18 main stage FD2 done t=25.1s
+  seed 18 main stage CA2 done t=32.5s
+  seed 18 main stage L2 done t=39.0s
+  seed 18 main stage L7 done t=45.4s
+seed 18 done in 64.2s (total 1363s)
+  seed 19 main stage E0 done t=13.7s
+  seed 19 main stage FD1 done t=19.4s
+  seed 19 main stage FD2 done t=25.1s
+  seed 19 main stage CA2 done t=32.4s
+  seed 19 main stage L2 done t=38.8s
+  seed 19 main stage L7 done t=45.8s
+seed 19 done in 64.3s (total 1427s)
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_a_probe_complexity.json
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\metadata.json
+total 1428.8338522911072 s

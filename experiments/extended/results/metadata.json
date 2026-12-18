@@ -1,0 +1,326 @@
+{
+  "model_path": "C:\\writings\\PFN\\weights\\tabpfn-v3.5-fast-20260909.safetensors",
+  "model_sha256": "14e0b81285bca7a6d1ef121169f27f651f76dff49cad6c0b8779d5c836018550",
+  "tabpfn_version": "10.3.0",
+  "model_init": {
+    "n_estimators": 1,
+    "random_state": 42,
+    "device": "cuda",
+    "inference_config": {
+      "FINGERPRINT_FEATURE": true,
+      "FEATURE_SHIFT_METHOD": "shuffle"
+    }
+  },
+  "ensemble_member0_config": {
+    "add_fingerprint_feature": true,
+    "estimator_id": 0,
+    "feature_shift_decoder": "shuffle",
+    "flip_target": false,
+    "outlier_removal_std": 12.0,
+    "passthrough_inf": false,
+    "polynomial_features": "no"
+  },
+  "preprocessor_steps": [
+    "TorchAddFingerprintFeaturesStep",
+    "TorchShuffleFeaturesStep",
+    "TorchSoftClipOutliersStep"
+  ],
+  "hook_module_names": {
+    "E0": "x_embed (FourierPlusMetadataFeatureGroupEmbedder)",
+    "FD1": "feature_distribution_embedder.layers[0] (InducedSelfAttentionBlock)",
+    "FD2": "feature_distribution_embedder.layers[1] (InducedSelfAttentionBlock)",
+    "FD3": "feature_distribution_embedder.layers[2] (InducedSelfAttentionBlock)",
+    "CA1": "column_aggregator.blocks[0] (TransformerBlock)",
+    "CA2": "column_aggregator.blocks[1] (TransformerBlock)",
+    "CA3": "column_aggregator.out_ln (_DtypeMatchingRMSNorm)",
+    "L0": "icl_blocks[0] pre-hook (ICLTransformerBlock)",
+    "LN": "output_norm (_DtypeMatchingRMSNorm)",
+    "L1": "icl_blocks[0] (ICLTransformerBlock)",
+    "L2": "icl_blocks[1] (ICLTransformerBlock)",
+    "L3": "icl_blocks[2] (ICLTransformerBlock)",
+    "L4": "icl_blocks[3] (ICLTransformerBlock)",
+    "L5": "icl_blocks[4] (ICLTransformerBlock)",
+    "L6": "icl_blocks[5] (ICLTransformerBlock)",
+    "L7": "icl_blocks[6] (ICLTransformerBlock)",
+    "L8": "icl_blocks[7] (ICLTransformerBlock)"
+  },
+  "hook_shapes_stats_seed0_ab_plus_c": {
+    "E0": {
+      "shape": [
+        2048,
+        4,
+        128
+      ],
+      "dtype": "float32",
+      "mean": 0.059513356536626816,
+      "std": 1.7830456495285034,
+      "min": -9.023975372314453,
+      "max": 7.9185075759887695
+    },
+    "FD1": {
+      "shape": [
+        2048,
+        4,
+        128
+      ],
+      "dtype": "float32",
+      "mean": -0.01604543626308441,
+      "std": 1.9515767097473145,
+      "min": -9.974387168884277,
+      "max": 9.106436729431152
+    },
+    "FD2": {
+      "shape": [
+        2048,
+        4,
+        128
+      ],
+      "dtype": "float32",
+      "mean": -0.1117398738861084,
+      "std": 3.035135507583618,
+      "min": -14.773834228515625,
+      "max": 14.083745956420898
+    },
+    "FD3": {
+      "shape": [
+        2048,
+        4,
+        128
+      ],
+      "dtype": "float32",
+      "mean": -0.7228502035140991,
+      "std": 7.525501251220703,
+      "min": -28.15555191040039,
+      "max": 26.33687400817871
+    },
+    "CA1": {
+      "shape": [
+        2048,
+        12,
+        128
+      ],
+      "dtype": "float32",
+      "mean": -0.1057877168059349,
+      "std": 4.96812105178833,
+      "min": -20.73332977294922,
+      "max": 17.449020385742188
+    },
+    "CA2": {
+      "shape": [
+        2048,
+        12,
+        128
+      ],
+      "dtype": "float32",
+      "mean": 0.0954979881644249,
+      "std": 5.886418342590332,
+      "min": -26.50194549560547,
+      "max": 39.66474151611328
+    },
+    "CA3": {
+      "shape": [
+        2048,
+        8,
+        128
+      ],
+      "dtype": "float32",
+      "mean": 0.3187289834022522,
+      "std": 3.0773775577545166,
+      "min": -38.91397476196289,
+      "max": 46.57199478149414
+    },
+    "L0": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": 0.3187289834022522,
+      "std": 3.0773775577545166,
+      "min": -38.91397476196289,
+      "max": 46.57199478149414
+    },
+    "L1": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.03530671447515488,
+      "std": 4.051365375518799,
+      "min": -114.24301147460938,
+      "max": 30.268627166748047
+    },
+    "L2": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.09664520621299744,
+      "std": 4.9000678062438965,
+      "min": -139.38563537597656,
+      "max": 40.50432205200195
+    },
+    "L3": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.13990013301372528,
+      "std": 5.515386581420898,
+      "min": -159.86590576171875,
+      "max": 48.771331787109375
+    },
+    "L4": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.19389566779136658,
+      "std": 5.958393573760986,
+      "min": -172.49749755859375,
+      "max": 58.027191162109375
+    },
+    "L5": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.22030195593833923,
+      "std": 6.311657428741455,
+      "min": -182.78982543945312,
+      "max": 62.99944305419922
+    },
+    "L6": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.273327112197876,
+      "std": 6.425621032714844,
+      "min": -187.97796630859375,
+      "max": 62.98674774169922
+    },
+    "L7": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.259194940328598,
+      "std": 6.309033393859863,
+      "min": -162.30250549316406,
+      "max": 67.08108520507812
+    },
+    "L8": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.22839859127998352,
+      "std": 9.610777854919434,
+      "min": -209.5767822265625,
+      "max": 134.435791015625
+    },
+    "LN": {
+      "shape": [
+        2048,
+        1024
+      ],
+      "dtype": "float32",
+      "mean": -0.008019727654755116,
+      "std": 0.21714164316654205,
+      "min": -6.000298976898193,
+      "max": 3.348601818084717
+    }
+  },
+  "internal_order_labels_d3": [
+    "fp",
+    "c",
+    "a",
+    "b"
+  ],
+  "token_groups_d3": {
+    "j_abc": 1,
+    "j_abfp": 2,
+    "groups": {
+      "col0": [
+        "c",
+        "a",
+        "fp"
+      ],
+      "col1": [
+        "a",
+        "b",
+        "c"
+      ],
+      "col2": [
+        "b",
+        "fp",
+        "a"
+      ],
+      "col3": [
+        "fp",
+        "c",
+        "b"
+      ]
+    }
+  },
+  "probe_params": {
+    "linear_ridge_alphas": [
+      1e-05,
+      3.1622776601683795e-05,
+      0.0001,
+      0.00031622776601683794,
+      0.001,
+      0.0031622776601683794,
+      0.01,
+      0.03162277660168379,
+      0.1,
+      0.31622776601683794,
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0,
+      316.22776601683796,
+      1000.0,
+      3162.2776601683795,
+      10000.0
+    ],
+    "poly2_kernel": "K=(x^T x'/d + 1)^2 on train-RMS-standardized features; LOOCV alpha",
+    "mlp": {
+      "hidden_main": {
+        "mlp_1": [
+          64
+        ],
+        "mlp_2": [
+          64,
+          32
+        ]
+      },
+      "probe_seeds": 3,
+      "optimizer": "AdamW",
+      "lr": 0.003,
+      "weight_decay": 0.01,
+      "max_epochs": 180,
+      "internal_val_frac": 0.15,
+      "activation": "GELU",
+      "standardize": "train mean + train RMS"
+    },
+    "split": "make_split(n=2048, seed=dgp_seed, test_frac=0.25) -> 1536/512"
+  },
+  "dgp": {
+    "task": "ab_plus_c: y=ab+c",
+    "seeds": "0..N-1 (rng 1000+seed)",
+    "n_ctx": 512,
+    "n_query": 2048,
+    "data_hash_seed0": "4ec91b3bcdc152a0"
+  }
+}

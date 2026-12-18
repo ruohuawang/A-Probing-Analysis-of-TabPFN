@@ -1,0 +1,34 @@
+[partial rerun] tasks=['context_coeff']; existing tasks kept
+=== task context_coeff ===
+[context_coeff] fit 0 done 3.5s (task total 3s)
+[context_coeff] fit 1 done 2.8s (task total 6s)
+[context_coeff] fit 2 done 2.8s (task total 9s)
+[context_coeff] fit 3 done 2.9s (task total 12s)
+[context_coeff] fit 4 done 3.0s (task total 15s)
+[context_coeff] fit 5 done 2.9s (task total 18s)
+[context_coeff] fit 6 done 2.9s (task total 21s)
+[context_coeff] fit 7 done 3.2s (task total 24s)
+[context_coeff] fit 8 done 2.9s (task total 27s)
+[context_coeff] fit 9 done 2.8s (task total 30s)
+[context_coeff] fit 10 done 2.9s (task total 33s)
+[context_coeff] fit 11 done 3.0s (task total 36s)
+[context_coeff] fit 12 done 2.9s (task total 38s)
+[context_coeff] fit 13 done 3.2s (task total 42s)
+[context_coeff] fit 14 done 3.0s (task total 45s)
+[context_coeff] fit 15 done 3.1s (task total 48s)
+[context_coeff] fit 16 done 2.9s (task total 51s)
+[context_coeff] fit 17 done 2.9s (task total 53s)
+[context_coeff] fit 18 done 2.9s (task total 56s)
+[context_coeff] fit 19 done 3.3s (task total 60s)
+[context_coeff] stage FD1 metrics done (elapsed 61s)
+[context_coeff] stage FD2 metrics done (elapsed 62s)
+[context_coeff] stage CA2 metrics done (elapsed 65s)
+[context_coeff] stage L2 metrics done (elapsed 67s)
+[context_coeff] stage L7 metrics done (elapsed 69s)
+[context_coeff] subspace FD1: sim ab-y=0.9632 alpha-y=1.0000 ab-alpha=0.9632 rank={'ab': 16, 'alpha_ab': 13, 'y': 13} thr=0.95 diff=0.0368 CI=[0.00554511044132581, 0.10457824743424333]
+[context_coeff] subspace FD2: sim ab-y=0.9298 alpha-y=0.9938 ab-alpha=0.9349 rank={'ab': 16, 'alpha_ab': 16, 'y': 16} thr=0.95 diff=0.0640 CI=[0.0037478120405144426, 0.11173755688626505]
+[context_coeff] subspace CA2: sim ab-y=0.9350 alpha-y=0.9919 ab-alpha=0.9431 rank={'ab': 18, 'alpha_ab': 17, 'y': 17} thr=0.95 diff=0.0569 CI=[0.014772639877734226, 0.125152044142012]
+[context_coeff] subspace L2: sim ab-y=0.9767 alpha-y=0.9835 ab-alpha=0.9912 rank={'ab': 18, 'alpha_ab': 17, 'y': 17} thr=0.95 diff=0.0068 CI=[-0.0011491971724565662, 0.0762914958905351]
+[context_coeff] subspace L7: sim ab-y=0.8532 alpha-y=0.8791 ab-alpha=0.9453 rank={'ab': 18, 'alpha_ab': 16, 'y': 16} thr=0.95 diff=0.0259 CI=[-0.050351955404972726, 0.045282426943835295]
+saved C:\writings\tabpfn机制研究\github_upload\experiments\extended\results\results_d_crossfit_alignment.json
+total 71.17254781723022 s

@@ -1,0 +1,31 @@
+=== hidden_quad | Hidden / cancelled intermediate: y = (a*b)*(a*b + 1) + c ===
+[hidden_quad taskvector rep 0] alpha=1.0 test_MSE_impr=7.329% net_alpha=1.0 test_MSE_net=8.809% orth_net=5.725% res_corr=0.2867 (10.9s)
+[hidden_quad taskvector rep 1] alpha=1.0 test_MSE_impr=29.073% net_alpha=1.0 test_MSE_net=-8.434% orth_net=-7.959% res_corr=0.1379 (10.2s)
+[hidden_quad taskvector rep 2] alpha=1.5 test_MSE_impr=19.100% net_alpha=1.5 test_MSE_net=-11.359% orth_net=-31.009% res_corr=-0.2404 (10.1s)
+
+=== Task-vector summary (hidden_quad) ===
+L0: cos=0.994 ||d||=19.47 removed=0.2035 test_old=18.501% test_net=-3.661% orth_net=-11.081% corr=0.0614
+L2: cos=0.995 ||d||=22.02 removed=0.2333 test_old=18.838% test_net=-2.295% orth_net=-1.133% corr=0.0754
+L5: cos=0.994 ||d||=27.40 removed=0.2584 test_old=17.368% test_net=-4.759% orth_net=-8.880% corr=0.1036
+LN: cos=0.982 ||d||=1.21 removed=0.2956 test_old=0.659% test_net=-28.749% orth_net=-28.983% corr=0.2095
+saved C:\writings\tabpfn机制研究\github_upload\experiments\hidden_quad\results_taskvector.json
+[hidden_quad:centered taskvector rep 0] alpha=1.0 test_MSE_impr=-14.697% net_alpha=1.0 test_MSE_net=-12.865% orth_net=-72.857% res_corr=-0.0710 (10.2s)
+[hidden_quad:centered taskvector rep 1] alpha=1.5 test_MSE_impr=23.925% net_alpha=1.5 test_MSE_net=-16.304% orth_net=-12.752% res_corr=-0.0148 (10.1s)
+[hidden_quad:centered taskvector rep 2] alpha=2.0 test_MSE_impr=-7.379% net_alpha=2.0 test_MSE_net=-47.807% orth_net=-40.529% res_corr=-0.1688 (10.1s)
+
+=== Task-vector summary (hidden_quad_centered) ===
+L0: cos=0.992 ||d||=18.56 removed=0.1645 test_old=0.616% test_net=-25.659% orth_net=-42.046% corr=-0.0849
+L2: cos=0.993 ||d||=21.17 removed=0.2224 test_old=14.727% test_net=-6.857% orth_net=-10.255% corr=0.0022
+L5: cos=0.992 ||d||=25.04 removed=0.3141 test_old=16.459% test_net=-6.733% orth_net=-23.888% corr=0.1967
+LN: cos=0.978 ||d||=1.13 removed=0.3318 test_old=1.764% test_net=-27.149% orth_net=-26.523% corr=0.2228
+saved C:\writings\tabpfn机制研究\github_upload\experiments\hidden_quad\results_taskvector_centered.json
+[hidden_quad:mirror taskvector rep 0] alpha=0.0 test_MSE_impr=-0.040% net_alpha=0.0 test_MSE_net=-0.040% orth_net=-0.040% res_corr=-0.0121 (10.2s)
+[hidden_quad:mirror taskvector rep 1] alpha=0.0 test_MSE_impr=0.060% net_alpha=0.0 test_MSE_net=0.060% orth_net=0.274% res_corr=0.0249 (10.1s)
+[hidden_quad:mirror taskvector rep 2] alpha=0.0 test_MSE_impr=-0.210% net_alpha=0.0 test_MSE_net=-0.210% orth_net=0.612% res_corr=-0.1783 (10.2s)
+
+=== Task-vector summary (hidden_quad_mirror) ===
+L0: cos=0.995 ||d||=18.16 removed=0.2327 test_old=-0.063% test_net=-0.063% orth_net=0.282% corr=-0.0552
+L2: cos=0.994 ||d||=20.60 removed=0.2360 test_old=-0.063% test_net=-0.063% orth_net=-0.647% corr=-0.0552
+L5: cos=0.985 ||d||=21.55 removed=0.1270 test_old=-0.063% test_net=-0.063% orth_net=-0.590% corr=-0.0552
+LN: cos=0.929 ||d||=0.82 removed=0.0897 test_old=-0.063% test_net=-0.063% orth_net=-0.191% corr=-0.0552
+saved C:\writings\tabpfn机制研究\github_upload\experiments\hidden_quad\results_taskvector_mirror.json
